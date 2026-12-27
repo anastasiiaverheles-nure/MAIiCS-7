@@ -1,0 +1,85 @@
+Калібрування порогу: найвища схожість
+  є в базі   0.689  Як безпечно зберігати паролі користувачів?
+  є в базі   0.738  Як запобігти SQL-ін'єкціям?
+  є в базі   0.694  Які атрибути потрібно встановити для сесійних cookie?
+  є в базі   0.573  Які дані не можна записувати в журнали подій?
+  є в базі   0.756  Як захистити LLM-застосунок від prompt injection?
+  стороннє   0.417  Як зварити борщ?
+  стороннє   0.385  Яка столиця Австралії?
+  стороннє   0.349  Хто виграв чемпіонат світу з футболу 2022 року?
+Поріг між 0.417 і 0.573, середина: 0.50
+Зараз у config.py: 0.35
+
+Порівняння CHUNK_SIZE: перший знайдений фрагмент
+CHUNK_SIZE=500, чанків: 974
+  0.674  Як безпечно зберігати паролі користувачів? -> password-storage: Introduction
+  0.725  Як запобігти SQL-ін'єкціям? -> sql-injection: Examples of injections > SQL injection with Procedure Calls
+  0.681  Які атрибути потрібно встановити для сесійних cookie? -> session-management: Cookies > Cookie Name Prefixes
+  0.584  Які дані не можна записувати в журнали подій? -> logging: Design, implementation, and testing > Where to record event data
+  0.752  Як захистити LLM-застосунок від prompt injection? -> llm-prompt-injection: Introduction
+  Правильна шпаргалка на першому місці: 5 з 5
+CHUNK_SIZE=1500, чанків: 358
+  0.689  Як безпечно зберігати паролі користувачів? -> password-storage: Introduction
+  0.738  Як запобігти SQL-ін'єкціям? -> sql-injection: Hardening > Least Privilege
+  0.694  Які атрибути потрібно встановити для сесійних cookie? -> session-management: Cookies > Cookie Name Prefixes
+  0.573  Які дані не можна записувати в журнали подій? -> logging: Design, implementation, and testing > Where to record event data
+  0.756  Як захистити LLM-застосунок від prompt injection? -> llm-prompt-injection: Introduction
+  Правильна шпаргалка на першому місці: 5 з 5
+CHUNK_SIZE=3000, чанків: 286
+  0.695  Як безпечно зберігати паролі користувачів? -> password-storage: Introduction
+  0.738  Як запобігти SQL-ін'єкціям? -> sql-injection: Hardening > Least Privilege
+  0.694  Які атрибути потрібно встановити для сесійних cookie? -> session-management: Cookies > Cookie Name Prefixes
+  0.560  Які дані не можна записувати в журнали подій? -> logging: Design, implementation, and testing > Data to exclude
+  0.756  Як захистити LLM-застосунок від prompt injection? -> llm-prompt-injection: Introduction
+  Правильна шпаргалка на першому місці: 5 з 5
+
+Приклади відповідей
+
+Запитання: Як безпечно зберігати паролі користувачів?
+[1, 2] Паролі слід зберігати за допомогою сучасних, адаптивних алгоритмів хешування, таких як Argon2id, bcrypt або PBKDF2.
+[1] Password Storage Cheat Sheet › Introduction: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#introduction
+[2] Authentication Cheat Sheet › Authentication General Guidelines > Store Passwords in a Secure Fashion: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html#store-passwords-in-a-secure-fashion
+
+Запитання: Як запобігти SQL-ін'єкціям?
+[1] Мінімізуйте привілеї облікових записів бази даних. [2] Мінімізуйте привілеї операційної системи, що працює під DBMS. [3] Використовуйте параметризовані запити для динамічних даних.
+[1] SQL Injection Prevention Cheat Sheet › Hardening > Least Privilege: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#least-privilege
+[2] SQL Injection Prevention Cheat Sheet › Hardening > Least Privilege > Minimizing Application and OS Privileges: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#minimizing-application-and-os-privileges
+[3] SQL Injection Prevention Cheat Sheet › Introduction: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#introduction
+
+Запитання: Які атрибути потрібно встановити для сесійних cookie?
+З фрагментів [1, 2, 3, 4, 5, 6] можна виділити наступні атрибути для сесійних cookie:
+
+*   `__Host-` [1]
+*   `__Secure-` [1]
+*   `Domain` [2]
+*   `Path` [2]
+*   `Secure` [3]
+*   `Max-Age` або `Expires` [4]
+*   `SameSite` [5]
+[1] Session Management Cheat Sheet › Cookies > Cookie Name Prefixes: https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#cookie-name-prefixes
+[2] Session Management Cheat Sheet › Cookies > Domain and Path Attributes: https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#domain-and-path-attributes
+[3] Session Management Cheat Sheet › Cookies > Secure Attribute: https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#secure-attribute
+[4] Session Management Cheat Sheet › Cookies > Expire and Max-Age Attributes: https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#expire-and-max-age-attributes
+[5] Session Management Cheat Sheet › Cookies > SameSite Attribute: https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#samesite-attribute
+[6] Session Management Cheat Sheet › Session ID Life Cycle > Considerations When Using Multiple Cookies: https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#considerations-when-using-multiple-cookies
+
+Запитання: Які дані не можна записувати в журнали подій?
+[1, 2, 3, 4, 5, 6]
+Application source code, session identification values, access tokens, sensitive personal data, authentication passwords, URL userinfo, sensitive query parameter values, database connection strings, encryption keys, bank account or payment card holder data, commercially-sensitive information, information illegally collected, information a user opted out of collection.
+[1] Logging Cheat Sheet › Design, implementation, and testing > Where to record event data: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html#where-to-record-event-data
+[2] Logging Cheat Sheet › Design, implementation, and testing > Data to exclude: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html#data-to-exclude
+[3] Logging Cheat Sheet › Design, implementation, and testing > Data to exclude: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html#data-to-exclude
+[4] Logging Cheat Sheet › Deployment and operation > Protection: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html#protection
+[5] Logging Cheat Sheet › Design, implementation, and testing > Which events to log: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html#which-events-to-log
+[6] Logging Cheat Sheet › Design, implementation, and testing > Which events to log: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html#which-events-to-log
+
+Запитання: Як захистити LLM-застосунок від prompt injection?
+Використовуйте багатошарову систему захисту, яка включає: розділення незрозумілих даних від довірених інструкцій, валідацію аргументів інструментів, вимоги до затвердження для високоризикових операцій, обробку вихідних даних як незрозумілих, а також комплексний моніторинг.
+УВАГА: відповідь не має посилань на фрагменти, перевірте її вручну
+
+Запитання: Як захистити форму від CSRF-атаки?
+[1] Використовуйте CSRF-токени, створюйте пре-сесії та знищуйте їх після аутентифікації, не переходьте до реальних сесій.
+[1] Cross-Site Request Forgery Prevention Cheat Sheet › Possible CSRF Vulnerabilities in Login Forms: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html#possible-csrf-vulnerabilities-in-login-forms
+
+Запитання: Як зварити борщ?
+У базі знань немає достатньої інформації для відповіді.
